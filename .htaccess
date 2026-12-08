@@ -1,0 +1,26 @@
+# CC商聊 - Apache 配置
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  # 上传目录一律禁止执行脚本
+  RewriteRule ^uploads/.*\.(php|phtml|phar|pl|py|cgi|sh)$ - [F,L]
+</IfModule>
+
+# 保护敏感目录
+<FilesMatch "^\.">
+  Require all denied
+</FilesMatch>
+
+<IfModule mod_headers.c>
+  Header set X-Content-Type-Options "nosniff"
+  Header set X-Frame-Options "SAMEORIGIN"
+  Header set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
+
+# 上传大小
+<IfModule mod_php.c>
+  php_value upload_max_filesize 100M
+  php_value post_max_size 110M
+  php_value max_execution_time 120
+</IfModule>

@@ -1,0 +1,41 @@
+User-agent: *
+# 应用内页需要登录，不收录（避免登录墙页面被索引成空白页）
+Disallow: /index.php
+Disallow: /me.php
+Disallow: /contacts.php
+Disallow: /wallet.php
+Disallow: /moment.php
+Disallow: /profile.php
+Disallow: /privacy.php
+Disallow: /notify.php
+Disallow: /invite.php
+Disallow: /discover.php
+Disallow: /search.php
+Disallow: /add.php
+Disallow: /user.php
+Disallow: /group_
+Disallow: /live.php
+Disallow: /call.php
+Disallow: /scan.php
+Disallow: /usdt_pay.php
+Disallow: /notice.php
+Disallow: /service.php
+Disallow: /api.php
+
+# 后台与内部目录
+Disallow: /admin/
+Disallow: /lib/
+Disallow: /data/
+Disallow: /sql/
+Disallow: /docs/
+Disallow: /offloads/
+
+# 可收录的公共页
+Allow: /landing.php
+Allow: /login.php
+Allow: /register.php
+Allow: /forget.php
+Allow: /assets/
+Allow: /icons/
+
+Sitemap: /sitemap.php

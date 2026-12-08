@@ -1,0 +1,33 @@
+# ---- 运行时数据 ----
+data/*.db
+data/*.db-journal
+data/*.db-wal
+data/*.db-shm
+data/*.log
+data/ratelimit*
+data/throttle*
+
+# ---- 用户上传内容（保留目录与占位） ----
+uploads/*
+!uploads/.gitkeep
+!uploads/.htaccess
+!uploads/*/
+!uploads/*/.gitkeep
+!uploads/*/.htaccess
+
+# ---- 敏感配置 ----
+.env
+.env.*
+config.local.php
+
+# ---- 编辑器 / 系统 ----
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- 依赖 / 构建 ----
+vendor/
+node_modules/
